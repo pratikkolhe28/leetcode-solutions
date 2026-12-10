@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0566-reshape-the-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0645-set-mismatch) |
+| [0705-design-hashset](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0705-design-hashset) |
 | [0766-toeplitz-matrix](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0766-toeplitz-matrix) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0867-transpose-matrix) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0645-set-mismatch) |
+| [0705-design-hashset](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0705-design-hashset) |
 | [0970-powerful-integers](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0970-powerful-integers) |
 | [1331-rank-transform-of-an-array](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0328-odd-even-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
+| [0705-design-hashset](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0705-design-hashset) |
 | [0876-middle-of-the-linked-list](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Two Pointers
@@ -651,6 +654,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0705-design-hashset](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0705-design-hashset) |
 | [1352-product-of-the-last-k-numbers](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 ## Heap (Priority Queue)
 |  |
@@ -664,4 +668,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0070-climbing-stairs) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/pratikkolhe28/leetcode-solutions/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
